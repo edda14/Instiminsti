@@ -23,7 +23,7 @@
 
 <body onload="render()">
     <nav>
-        <h1 class="Instiminsti">Instagram</h1>
+        <h1 class="Instiminsti">Instiminsti</h1>
         <div class="navDiv">
             <div class="section1">
                 <div><i class="fa-solid fa-house  icon"></i>
@@ -114,6 +114,8 @@
         </div>
     </div>
 
+    <div id="impressum" class="d-none"></div>
+
     <div class="content" id="content"></div>
 
     <div class="rightNav">
@@ -193,7 +195,7 @@
             <p>.</p>
             <p class="rechtlichesContent">Datenrichtlinien</p>
             <p>.</p>
-            <p class="rechtlichesContent">Nutzungsbedingungen und Impressum</p>
+            <a onclick="openImpressum()" class="rechtlichesContent" href="./legal-notice.html">Impressum</a>
             <p>.</p>
             <p class="rechtlichesContent">Standorte</p>
             <p>.</p>

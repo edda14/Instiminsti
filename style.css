@@ -180,7 +180,6 @@
 
  }
 
-
  .profilePicuterBig {
      width: 44px;
      height: 44px;
@@ -195,8 +194,6 @@
      cursor: pointer;
  }
 
-
-
  .profile {
      display: flex;
      flex-direction: row;
@@ -210,8 +207,6 @@
      align-items: center;
      justify-content: space-between;
      padding-right: 80px;
-
-
  }
 
  .blue {
@@ -283,8 +278,6 @@
      justify-content: start;
      flex-direction: row;
      padding-top: 40px;
-
-
  }
 
  .rechtliches p {
@@ -330,6 +323,7 @@
  .postpicture {
      width: 80%;
      object-fit: cover;
+     cursor: pointer;
  }
 
 
@@ -409,8 +403,6 @@
      margin-bottom: 10px;
  }
 
-
-
  .reactionsdiv {
      display: flex;
      flex-direction: row;
@@ -488,6 +480,116 @@
  .hover:hover {
      cursor: pointer;
  }
+
+ .rechtlichesContent {
+    color: rgb(114, 114, 114);
+    text-decoration: none;
+    font-size: 14px;
+ }
+
+ .legal-page {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    color: black;
+}
+
+.legal-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    line-height: 1.6;
+}
+
+.legal-content h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.legal-content h2 {
+    font-size: 22px;
+    margin-top: 32px;
+    margin-bottom: 12px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 32px;
+    color: rgb(0, 143, 252);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    color: rgb(0, 83, 146);
+}
+
+.postpicture-wrapper {
+    width: 80%;
+    position: relative;
+    cursor: pointer;
+}
+
+.postpicture {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.big-heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.6);
+    font-size: 90px;
+    color: rgb(255, 64, 64);
+    opacity: 0;
+    pointer-events: none;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.show-heart {
+    animation: heartPop 0.7s ease;
+}
+
+@keyframes heartPop {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.6);
+    }
+    20% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.15);
+    }
+    60% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.95);
+    }
+}
+
+.like-icon {
+    transform-origin: center;
+}
+
+.heart-pop {
+    animation: heartPopSmall 0.25s ease;
+}
+
+@keyframes heartPopSmall {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.22);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
 
  @media(max-width: 1360px) {
      .rightNav {
